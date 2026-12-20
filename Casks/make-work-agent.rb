@@ -1,6 +1,6 @@
 cask "make-work-agent" do
-  version "v1.10.0-b44-9cd44ca9"
-  sha256 "c593431b3b7c6b264aba4469a804186c314e10ba28a5428a1051e6eaf4c43315"
+  version "v1.10.0-b44-7686296d"
+  sha256 "f125a8cd52f669bb7389dd87c62942c5247f39bed8d391675a93fe696f448bc5"
 
   url "https://github.com/make-work/agent/releases/download/#{version}/MakeWork-Agent-arm64.dmg"
   name "Make Work Agent"
