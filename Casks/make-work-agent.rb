@@ -1,9 +1,9 @@
 cask "make-work-agent" do
-  version "v1.10.0-b65-91a8498e"
-  sha256 "4e61623e021d810f4cdcc814754d2a8ea5a9855fd18024df4ffc4d671195fd62"
+  version "v1.10.0-b66-7aeaf70a"
+  sha256 "11d97be5adc23c82b34395217da9fe1b0828fb0a2193c930eb3e8dd75ab584ae"
 
   url "https://github.com/make-work/agent/releases/download/#{version}/MakeWork-Agent-arm64.dmg"
-  name "Make Work Agent"
+  name "Minibrain Agent"
   desc "RepoPrompt CE build for Apple Silicon"
   homepage "https://github.com/make-work/agent"
 
