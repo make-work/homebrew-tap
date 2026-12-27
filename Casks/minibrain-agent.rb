@@ -1,10 +1,10 @@
 cask "minibrain-agent" do
-  version "v1.10.0-b83-e9530d04"
-  sha256 "06c65f2de5d3fe2dfc4c47eb2f15b3c40faba6da70f4a65fabe74542573760ba"
+  version "v1.10.0-b84-093ae7cc"
+  sha256 "b528db89d0e484fae55dd6e512cfa6378b489158bbae7cbbe5d8c9030a09c10f"
 
   url "https://github.com/make-work/agent/releases/download/#{version}/Minibrain-Agent-arm64.dmg"
-  name "Minibrain Agent"
-  desc "Minibrain Agent for Apple Silicon"
+  name "minibrain Agent"
+  desc "minibrain Agent for Apple Silicon"
   homepage "https://github.com/make-work/agent"
 
   auto_updates true
