@@ -1,6 +1,6 @@
 cask "minibrain-agent" do
-  version "v1.10.0-b85-713c9f96"
-  sha256 "4d38f9be963e25f61e1a5af6451752247ee262958b6d242fc953c4f899f40635"
+  version "v1.10.0-b86-fa64deb6"
+  sha256 "ebe0730aba2865ba96c8687df09bead8452319f77cf86d2b92ce3529fa34f231"
 
   url "https://github.com/make-work/agent/releases/download/#{version}/Minibrain-Agent-arm64.dmg"
   name "minibrain Agent"
